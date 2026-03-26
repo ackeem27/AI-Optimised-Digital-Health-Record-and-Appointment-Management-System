@@ -1,17 +1,24 @@
-# AI-Optimized Digital Health Record System (Core Intelligence)
+# README
 
-This repository holds the core intelligence algorithms and models for our final year project. 
-Since this is being set up by the group leader, the basic Rails directory structure (`app/models`, `app/services`, etc.) is provided to hold the Priority Logic, Scoring System, and Queue Sorting algorithms.
+This README would normally document whatever steps are necessary to get the
+application up and running.
 
-## Core Features Implemented:
-1. **Symptom Analyzer Service**: Translates patient symptoms to priority levels and scores based on rule-based AI logic.
-2. **Queue Manager Service**: Sorts patients in real-time based on priority scores and arrival times.
-3. **Appointment Scheduler Service**: Assigns available time slots based on the patient queue.
-4. **Base Models**: `User`, `PatientRecord`, and `Appointment` setup for integration.
+Things you may want to cover:
 
-## How to use this for the rest of the team:
-- Ensure you have ruby and rails installed.
-- You can scaffold a new rails app on top of this or copy these files into your fully generated rails app:
-  - Move `app/models/*` to your models folder.
-  - Move `app/services/*` to your services folder.
-  - Apply the schema by copying the core columns from these models into your migrations.
+* Ruby version
+
+* System dependencies
+
+* Configuration
+
+* Database creation
+
+* Database initialization
+
+* How to run the test suite
+
+* Services (job queues, cache servers, search engines, etc.)
+
+* Deployment instructions
+
+* ...
